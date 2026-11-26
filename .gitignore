@@ -1,0 +1,43 @@
+# Secrets: keys live in the macOS Keychain. These rules are a backstop.
+.env
+.env.*
+*.env
+!.env.example
+.envrc
+.netrc
+.runpod/
+*.key
+*.pem
+*.token
+hf_token
+.hf_token
+secrets.*
+credentials*.json
+
+# Local diagnostics can contain URLs, headers and account identifiers.
+*.log
+logs/*
+
+# Experiment data stays out of git while runs happen; committed compressed, with hashes, after runs finish.
+data/
+derived/
+
+# Local copies of large basis files or lenses (verified against SHA-256 in config/pins.json)
+*.npz
+*.pt
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editor / local agent settings
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.kiro/

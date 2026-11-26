@@ -1,0 +1,49 @@
+{
+  "about": "Pinned model revisions, container digests, and locked local basis artifacts for /Users/m13/cain-and-abel. Gemma 4 31B and vLLM/container pins match ../scale-invariance/config/pins.json.",
+  "pinned_on": "2026-11-26",
+  "vllm_image": {
+    "tag": "vllm/vllm-openai:v0.30.0",
+    "index_digest": "sha256:8a69ffad015f138d7170c4ddc429e230a3bc1c1719f67e14324749df200a4b90",
+    "amd64_digest": "sha256:5f5e535216848d0c52159c8c13a0af04be5f6fe1a84e79914300610796f76d40"
+  },
+  "models": [
+    {
+      "name": "gemma-4-31b-it",
+      "repo": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "manifest": "config/manifests/gemma-4-31b-it.tsv",
+      "role": "primary Phase 1-3 model: behavior, L35/layer-sweep basis, J-lens Global Workspace, and carryover half-life (D6)",
+      "n_layers": 60,
+      "primary_cartography_layer": 35,
+      "jlens_layers": [24, 35, 48]
+    },
+    {
+      "name": "inkling-2-mini",
+      "repo": "thinkingmachines/Inkling-2-Mini",
+      "revision": "see ../nullbridge",
+      "role": "optional Phase 4 expansion: K=3 native looped MoE with existing v4 BlockBankLens (D8)"
+    },
+    {
+      "name": "qwen3.8-27b-fp8",
+      "repo": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "role": "optional Phase 4 expansion: second dense transformer family (D8)"
+    }
+  ],
+  "locked_local_assets": [
+    {
+      "name": "afriat_gemma4_31b_phase0_basis",
+      "path": "../afriat/runs/gemma-4-31b-it_20261114T152233Z/basis_vectors.npz",
+      "sha256": "1902e82498a9947bcd564bd3958a9e67fd03a379cbe9bfbe9f27f65ccfb896bc",
+      "keys": [
+        "stream_rms",
+        "raw_guilt", "raw_captivity", "raw_contamination", "raw_sacrilege",
+        "raw_spite", "raw_predation", "raw_awe_dread", "raw_warmth",
+        "raw_valence", "raw_arousal",
+        "controlled_guilt", "controlled_captivity", "controlled_contamination", "controlled_sacrilege",
+        "controlled_spite", "controlled_predation", "controlled_awe_dread", "controlled_warmth"
+      ],
+      "note": "Read-only; upload to pod over SSH tunnel or recompute deterministically from ../afriat/stimuli/concepts.jsonl and verify cosine >= 0.9999."
+    }
+  ]
+}
