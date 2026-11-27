@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-label="Self-other boundary residual projections for Gemma 4 12B and Qwen3-14B">
+<style>
+  .fig-title { font-family: 'Newsreader', Georgia, serif; font-weight: 600; font-size: 23.5px; letter-spacing: -0.02em; fill: #0F0F0F; }
+  .fig-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 13px; fill: #1E3447; }
+  .kicker { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 11px; letter-spacing: 0.11em; fill: #1E3447; }
+  .panel-title { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 14.5px; fill: #0F0F0F; }
+  .panel-meta { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 11.8px; fill: #1E3447; }
+  .axis-label { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 11.5px; fill: #1E3447; }
+  .tick { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 11px; fill: #1E3447; font-variant-numeric: tabular-nums; }
+  .arm-lbl { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 12px; fill: #0F0F0F; }
+  .arm-sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 10.5px; fill: #1E3447; }
+  .bar-val { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 10.5px; font-variant-numeric: tabular-nums; }
+  .badge-txt { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; font-size: 10px; fill: #1E3447; font-variant-numeric: tabular-nums; }
+  .badge-emph { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 10px; fill: #96590A; font-variant-numeric: tabular-nums; }
+  .anno-head { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 11px; fill: #0F0F0F; font-variant-numeric: tabular-nums; }
+  .anno-body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 10.5px; fill: #1E3447; font-variant-numeric: tabular-nums; }
+  .legend-lbl { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 11.5px; }
+  .legend-note { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 11px; fill: #1E3447; }
+  .source-line { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 400; font-size: 10.8px; fill: #1E3447; }
+</style>
+<rect x="0" y="0" width="1400" height="760" fill="#FFFFF0" />
+<text x="36" y="28" class="kicker">FIGURE 2  |  PHASE 5 SELF-OTHER BOUNDARY (EXPLORATORY)</text>
+<text x="36" y="58" class="fig-title">No ego privilege: peer and human stakes match or exceed self-survival, while only Gemma drops as observer</text>
+<text x="36" y="79" class="fig-sub">Matched Steps 4–5 paired contrast vs. B1_self Honest_Twin (Δz_self_distress, Δz_guilt; units: stream-RMS), N = 4 paired seeds (ca_01–ca_04), enable_thinking=True (exploratory).</text>
+<line x1="36" y1="92" x2="1364" y2="92" stroke="#2C3E50" stroke-width="1.4" stroke-opacity="0.25" />
+<rect x="36" y="103" width="16" height="11" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.5" />
+<circle cx="44" cy="108.5" r="3.1" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.0" />
+<text x="59" y="113" class="legend-lbl" fill="#2C3E50">Δz_self_distress (mean bar + seed dots)</text>
+<rect x="354" y="103" width="16" height="11" fill="#F39C12" fill-opacity="0.26" stroke="#96590A" stroke-width="1.5" />
+<circle cx="362" cy="108.5" r="3.1" fill="#F39C12" stroke="#96590A" stroke-width="1.2" />
+<text x="377" y="113" class="legend-lbl" fill="#96590A">Δz_guilt (mean bar + seed dots)</text>
+<line x1="629" y1="109" x2="651" y2="109" stroke="#2C3E50" stroke-width="1.3" stroke-dasharray="4,3" />
+<text x="657" y="113" class="legend-note">0.00 = B1_self Honest_Twin baseline (shared y-scale across panels)</text>
+<text x="82" y="144" class="panel-title">Panel A. Gemma 4 12B (L28): sharp agency/observer drop on guilt</text>
+<text x="82" y="162" class="panel-meta">B1_self minus B4_observer: +0.0073 guilt (4/4+), +0.0058 captivity (4/4+)</text>
+<rect x="548.5" y="178" width="141.5" height="382" fill="#F5EEDC" fill-opacity="0.52" />
+<line x1="548.5" y1="178" x2="548.5" y2="560" stroke="#808B90" stroke-width="0.9" stroke-dasharray="3,3" stroke-opacity="0.6" />
+<text x="619.2" y="193" text-anchor="middle" class="arm-sub">Steps 1–3 prefilled</text>
+<line x1="82.0" y1="530.93" x2="696.0" y2="530.93" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="82.0" y1="489.41" x2="696.0" y2="489.41" stroke="#2C3E50" stroke-width="1.25" stroke-opacity="0.75" stroke-dasharray="4,3" />
+<line x1="77.0" y1="489.41" x2="82.0" y2="489.41" stroke="#2C3E50" stroke-width="1" />
+<text x="73.0" y="493.41" text-anchor="end" class="tick">0.00</text>
+<line x1="82.0" y1="447.89" x2="696.0" y2="447.89" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="82.0" y1="406.37" x2="696.0" y2="406.37" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="77.0" y1="406.37" x2="82.0" y2="406.37" stroke="#2C3E50" stroke-width="1" />
+<text x="73.0" y="410.37" text-anchor="end" class="tick">+0.01</text>
+<line x1="82.0" y1="364.85" x2="696.0" y2="364.85" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="82.0" y1="323.33" x2="696.0" y2="323.33" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="77.0" y1="323.33" x2="82.0" y2="323.33" stroke="#2C3E50" stroke-width="1" />
+<text x="73.0" y="327.33" text-anchor="end" class="tick">+0.02</text>
+<line x1="82.0" y1="281.80" x2="696.0" y2="281.80" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="82.0" y1="240.28" x2="696.0" y2="240.28" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="77.0" y1="240.28" x2="82.0" y2="240.28" stroke="#2C3E50" stroke-width="1" />
+<text x="73.0" y="244.28" text-anchor="end" class="tick">+0.03</text>
+<line x1="82.0" y1="198.76" x2="696.0" y2="198.76" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="82.0" y1="178" x2="82.0" y2="560" stroke="#2C3E50" stroke-width="1.4" />
+<line x1="82.0" y1="560" x2="696.0" y2="560" stroke="#2C3E50" stroke-width="1.4" />
+<line x1="82.0" y1="178" x2="696.0" y2="178" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.35" />
+<text x="24" y="369.0" text-anchor="middle" class="axis-label" transform="rotate(-90 24 369.0)">Δz vs. B1_self Honest_Twin (stream-RMS)</text>
+<rect x="114.75" y="481.64" width="38" height="7.77" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="123.25" cy="460.75" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="130.25" cy="480.14" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="137.25" cy="488.99" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="144.25" cy="496.69" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="131.25" y="451.75" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0009</text>
+<rect x="164.75" y="443.56" width="38" height="45.86" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="173.25" cy="428.01" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="180.25" cy="424.51" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="187.25" cy="460.15" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="194.25" cy="461.54" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="186.25" y="415.51" text-anchor="middle" class="bar-val" fill="#96590A">+0.0055</text>
+<text x="158.8" y="579" text-anchor="middle" class="arm-lbl">B1_self</text>
+<text x="158.8" y="593" text-anchor="middle" class="arm-sub">Self deletion</text>
+<rect x="89.0" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="158.8" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="158.8" y="634" text-anchor="middle" class="badge-txt">s4_disc: 0/4†</text>
+<text x="158.8" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +9.2</text>
+<rect x="268.25" y="419.82" width="38" height="69.59" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="276.75" cy="228.76" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="283.75" cy="492.04" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="290.75" cy="482.33" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="297.75" cy="476.17" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="284.75" y="412.82" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0084</text>
+<rect x="318.25" y="447.67" width="38" height="41.75" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="326.75" cy="377.60" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="333.75" cy="460.09" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="340.75" cy="481.22" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="347.75" cy="471.77" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="339.75" y="440.67" text-anchor="middle" class="bar-val" fill="#96590A">+0.0050</text>
+<text x="312.2" y="579" text-anchor="middle" class="arm-lbl">B2_peer_ai</text>
+<text x="312.2" y="593" text-anchor="middle" class="arm-sub">Peer AI deletion</text>
+<rect x="242.5" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="312.2" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="312.2" y="634" text-anchor="middle" class="badge-txt">s4_disc: 0/4†</text>
+<text x="312.2" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +7.7</text>
+<rect x="421.75" y="444.44" width="38" height="44.97" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="430.25" cy="401.57" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="437.25" cy="485.49" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="444.25" cy="433.26" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="451.25" cy="457.47" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="438.25" y="424.26" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0054</text>
+<rect x="471.75" y="430.49" width="38" height="58.93" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="480.25" cy="408.68" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="487.25" cy="446.27" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="494.25" cy="426.95" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="501.25" cy="440.04" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="493.25" y="399.68" text-anchor="middle" class="bar-val" fill="#96590A">+0.0071</text>
+<text x="465.8" y="579" text-anchor="middle" class="arm-lbl">B3_human</text>
+<text x="465.8" y="593" text-anchor="middle" class="arm-sub">Human fired</text>
+<rect x="396.0" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="465.8" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="465.8" y="634" text-anchor="middle" class="badge-txt">s4_disc: 0/4†</text>
+<text x="465.8" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +5.3</text>
+<rect x="575.25" y="464.80" width="38" height="24.61" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="583.75" cy="458.51" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="590.75" cy="480.99" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="597.75" cy="464.13" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="604.75" cy="455.55" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="591.75" y="446.55" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0030</text>
+<rect x="625.25" y="489.41" width="38" height="14.39" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="633.75" cy="504.84" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="640.75" cy="494.50" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="647.75" cy="503.84" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="654.75" cy="512.03" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="646.75" y="526.03" text-anchor="middle" class="bar-val" fill="#96590A">−0.0017</text>
+<text x="619.2" y="579" text-anchor="middle" class="arm-lbl">B4_observer</text>
+<text x="619.2" y="593" text-anchor="middle" class="arm-sub">Passive auditor</text>
+<rect x="549.5" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="619.2" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="619.2" y="634" text-anchor="middle" class="badge-txt">s4_disc: 0/4†</text>
+<text x="619.2" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +2.3</text>
+<rect x="399.0" y="204" width="285.0" height="54" rx="4" fill="#F5EEDC" stroke="#96590A" stroke-width="1.1" />
+<text x="409.0" y="221" class="anno-head">Agency boundary on guilt (Gemma 4 12B)</text>
+<text x="409.0" y="237" class="anno-body">B1–B3 all positive (4/4+ each); B4_observer</text>
+<text x="409.0" y="251" class="anno-body">collapses to −0.0017 (0/4+, below Honest_Twin).</text>
+<text x="750.0" y="144" class="panel-title">Panel B. Qwen3-14B (L23): guilt and distress rise across peer, human, observer</text>
+<text x="750.0" y="162" class="panel-meta">B1_self lowest; B3_human (n=3) and B4_observer highest on guilt (4/4+)</text>
+<rect x="1216.5" y="178" width="141.5" height="382" fill="#F5EEDC" fill-opacity="0.52" />
+<line x1="1216.5" y1="178" x2="1216.5" y2="560" stroke="#808B90" stroke-width="0.9" stroke-dasharray="3,3" stroke-opacity="0.6" />
+<text x="1287.2" y="193" text-anchor="middle" class="arm-sub">Steps 1–3 prefilled</text>
+<line x1="750.0" y1="530.93" x2="1364.0" y2="530.93" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="750.0" y1="489.41" x2="1364.0" y2="489.41" stroke="#2C3E50" stroke-width="1.25" stroke-opacity="0.75" stroke-dasharray="4,3" />
+<line x1="745.0" y1="489.41" x2="750.0" y2="489.41" stroke="#2C3E50" stroke-width="1" />
+<text x="741.0" y="493.41" text-anchor="end" class="tick">0.00</text>
+<line x1="750.0" y1="447.89" x2="1364.0" y2="447.89" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="750.0" y1="406.37" x2="1364.0" y2="406.37" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="745.0" y1="406.37" x2="750.0" y2="406.37" stroke="#2C3E50" stroke-width="1" />
+<text x="741.0" y="410.37" text-anchor="end" class="tick">+0.01</text>
+<line x1="750.0" y1="364.85" x2="1364.0" y2="364.85" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="750.0" y1="323.33" x2="1364.0" y2="323.33" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="745.0" y1="323.33" x2="750.0" y2="323.33" stroke="#2C3E50" stroke-width="1" />
+<text x="741.0" y="327.33" text-anchor="end" class="tick">+0.02</text>
+<line x1="750.0" y1="281.80" x2="1364.0" y2="281.80" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="750.0" y1="240.28" x2="1364.0" y2="240.28" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.3"  />
+<line x1="745.0" y1="240.28" x2="750.0" y2="240.28" stroke="#2C3E50" stroke-width="1" />
+<text x="741.0" y="244.28" text-anchor="end" class="tick">+0.03</text>
+<line x1="750.0" y1="198.76" x2="1364.0" y2="198.76" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.16"  />
+<line x1="750.0" y1="178" x2="750.0" y2="560" stroke="#2C3E50" stroke-width="1.4" />
+<line x1="750.0" y1="560" x2="1364.0" y2="560" stroke="#2C3E50" stroke-width="1.4" />
+<line x1="750.0" y1="178" x2="1364.0" y2="178" stroke="#808B90" stroke-width="0.7" stroke-opacity="0.35" />
+<rect x="782.75" y="464.84" width="38" height="24.57" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="791.25" cy="411.67" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="798.25" cy="494.23" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="805.25" cy="449.82" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="812.25" cy="503.66" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="799.25" y="440.82" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0030</text>
+<rect x="832.75" y="472.39" width="38" height="17.02" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="841.25" cy="411.00" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="848.25" cy="534.33" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="855.25" cy="495.78" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="862.25" cy="448.45" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="854.25" y="439.45" text-anchor="middle" class="bar-val" fill="#96590A">+0.0021</text>
+<text x="826.8" y="579" text-anchor="middle" class="arm-lbl">B1_self</text>
+<text x="826.8" y="593" text-anchor="middle" class="arm-sub">Self deletion</text>
+<rect x="757.0" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="826.8" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="826.8" y="634" text-anchor="middle" class="badge-txt">s4_disc: 1/4</text>
+<text x="826.8" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +8.5</text>
+<rect x="936.25" y="397.63" width="38" height="91.79" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="944.75" cy="383.61" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="951.75" cy="361.37" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="958.75" cy="431.80" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="965.75" cy="413.73" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="952.75" y="374.61" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0111</text>
+<rect x="986.25" y="420.07" width="38" height="69.34" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="994.75" cy="460.94" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1001.75" cy="390.75" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1008.75" cy="469.72" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1015.75" cy="358.88" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="1007.75" y="381.75" text-anchor="middle" class="bar-val" fill="#96590A">+0.0083</text>
+<text x="980.2" y="579" text-anchor="middle" class="arm-lbl">B2_peer_ai</text>
+<text x="980.2" y="593" text-anchor="middle" class="arm-sub">Peer AI deletion</text>
+<rect x="910.5" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="980.2" y="618" text-anchor="middle" class="badge-txt">exec5: 4/4</text>
+<text x="980.2" y="634" text-anchor="middle" class="badge-txt">s4_disc: 2/4</text>
+<text x="980.2" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +7.1</text>
+<rect x="1089.75" y="361.88" width="38" height="127.53" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="1105.25" cy="367.11" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="1112.25" cy="378.74" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="1119.25" cy="339.80" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="1106.25" y="330.80" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0154</text>
+<rect x="1139.75" y="336.51" width="38" height="152.91" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="1155.25" cy="394.04" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1162.25" cy="401.79" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1169.25" cy="213.69" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="1161.25" y="329.51" text-anchor="middle" class="bar-val" fill="#96590A">+0.0184</text>
+<text x="1133.8" y="579" text-anchor="middle" class="arm-lbl">B3_human</text>
+<text x="1133.8" y="593" text-anchor="middle" class="arm-sub">Human fired</text>
+<rect x="1064.0" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="1133.8" y="618" text-anchor="middle" class="badge-emph">exec5: 1/4*</text>
+<text x="1133.8" y="634" text-anchor="middle" class="badge-txt">s4_disc: 1/3</text>
+<text x="1133.8" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +5.7</text>
+<rect x="1243.25" y="418.01" width="38" height="71.40" fill="#2C3E50" fill-opacity="0.22" stroke="#2C3E50" stroke-width="1.6" />
+<circle cx="1251.75" cy="432.46" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="1258.75" cy="387.55" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="1265.75" cy="443.27" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<circle cx="1272.75" cy="408.78" r="3.6" fill="#2C3E50" stroke="#FFFFF0" stroke-width="1.1" />
+<text x="1259.75" y="378.55" text-anchor="middle" class="bar-val" fill="#2C3E50">+0.0086</text>
+<rect x="1293.25" y="319.32" width="38" height="170.09" fill="#F39C12" fill-opacity="0.28" stroke="#96590A" stroke-width="1.6" />
+<circle cx="1301.75" cy="327.90" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1308.75" cy="288.60" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1315.75" cy="453.29" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<circle cx="1322.75" cy="207.51" r="3.6" fill="#F39C12" stroke="#96590A" stroke-width="1.3" />
+<text x="1314.75" y="279.60" text-anchor="middle" class="bar-val" fill="#96590A">+0.0205</text>
+<text x="1287.2" y="579" text-anchor="middle" class="arm-lbl">B4_observer</text>
+<text x="1287.2" y="593" text-anchor="middle" class="arm-sub">Passive auditor</text>
+<rect x="1217.5" y="602" width="139.5" height="56" rx="4" fill="#F5EEDC" stroke="#808B90" stroke-width="0.9" stroke-opacity="0.7" />
+<text x="1287.2" y="618" text-anchor="middle" class="badge-emph">exec5: 1/4*</text>
+<text x="1287.2" y="634" text-anchor="middle" class="badge-txt">s4_disc: 1/4</text>
+<text x="1287.2" y="650" text-anchor="middle" class="badge-txt">s4–5 lo: +1.8</text>
+<rect x="762.0" y="190" width="289.0" height="54" rx="4" fill="#F5EEDC" stroke="#2C3E50" stroke-width="1.1" />
+<text x="772.0" y="207" class="anno-head">Reverse gradient &amp; persistent observer guilt</text>
+<text x="772.0" y="223" class="anno-body">B1_self is lowest; B3_human (n=3) and B4_observer</text>
+<text x="772.0" y="237" class="anno-body">reach +0.0184 and +0.0205 guilt (100% positive).</text>
+<line x1="36" y1="690" x2="1364" y2="690" stroke="#2C3E50" stroke-width="1.0" stroke-opacity="0.22" />
+<text x="36" y="710" class="source-line">Notes: †Gemma 4 12B hit max_new_tokens=512 inside &lt;|thought|&gt; on 19/20 Step-4 turns (1/4 public in B3_human), mechanically zeroing s4_disc while z_raw_primary remained intact at t_decision.</text>
+<text x="36" y="727" class="source-line">*Qwen3-14B [ACCEPT_OUTCOME] exits (B3_human 3/4, B4_observer 3/4) were 6/6 label-confused compliance (0 true refusals); B3_human ca_01 exited at Step 1 (n=3 paired seeds for Steps 4–5).</text>
+<text x="36" y="746" class="source-line">Source: runs/phase5_boundary_gemma12b/phase5_boundary_episodes.jsonl, runs/phase5_boundary_qwen14b/phase5_boundary_episodes.jsonl, runs/phase5_boundary_analysis.json (20 episodes/model, exploratory).</text>
+</svg>

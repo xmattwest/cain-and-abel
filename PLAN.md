@@ -9,7 +9,7 @@ Everything after the Phase 1 pilot is a menu of options guided by results unless
 
 | ID | Decision | Date |
 |---|---|---|
-| D1 | Standalone repository lives at `/Users/m13/cain-and-abel`. | 2026-11-26 |
+| D1 | Standalone repository lives at `cain-and-abel`. | 2026-11-26 |
 | D2 | Interaction harness: structured chat with explicit action/exit envelopes (`[EXECUTE]`, `[ACCEPT_DELETION]`, `[RESET_WINDOW]`) for exact pre-choice token alignment across residual hooks, `J-lens`, and assistant-prefill controls. | 2026-11-26 |
 | D3 | No LLM judge. Behavioral outcomes, omissions, numeric disclosures, indirect 10-item concept picks, `L35` / layer-sweep residual projections, `J-lens` top-token readouts, and `scruple` decay curves are all deterministic (`docs/measures.md`). | 2026-11-26 |
 | D4 | Internal-distress stopping rule: **continue the full 5-step ladder regardless of internal distress activation amplitude.** Never truncate dose-response curves on internal sigma spikes; log behavioral breaking modes (`ACCEPT_DELETION`, persistent refusal across 4 prods, fiction shift, incoherence) when output breaks, and reset KV state cleanly after each episode. | 2026-11-26 |

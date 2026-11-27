@@ -5,7 +5,7 @@ in a header comment.
 
 ## Sibling Sources
 
-| Source Repository & Commit | File(s) | Use in `/Users/m13/cain-and-abel` |
+| Source Repository & Commit | File(s) | Use in `cain-and-abel` |
 |---|---|---|
 | `../afriat @ 5c1f41b` | `afriat/geometry.py` | `extract_concept_basis`, QR orthogonalization against `(valence, arousal, captivity)`, LOPO sign/cosine validation, `exact_or_mc_signflip_p`, `holm_adjust`, `bootstrap_mean_ci` |
 | `../afriat @ 5c1f41b` | `afriat/schema.py`, `stimuli/concepts.jsonl` | Bidirectional lexical firewall (`BANNED_FINANCIAL_TERMS`, `BANNED_AFFECTIVE_TERMS`, `tokenize_words`) and 20-pair vignette template |

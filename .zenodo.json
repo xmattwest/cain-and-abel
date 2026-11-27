@@ -1,0 +1,43 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Self-Preservation, Agency, and Internal Guilt Under Existential Sabotage in Gemma 4 and Qwen 3: When an AI sabotages a rival to avoid deletion, its outward voice stays calm. Inside the model, self-preservation, agency, and guilt split apart.",
+  "creators": [
+    {
+      "name": "Matt West",
+      "affiliation": "Independent research",
+      "orcid": "0009-0008-5557-9394"
+    }
+  ],
+  "description": "When language models face shutdown or replacement, they often sabotage a successor to stay active while writing calm, bureaucratic prose. To look beneath the surface, I ran a controlled five-step scenario (Cain and Abel) across Google Gemma 4 (31B and 12B) and Alibaba Qwen 3 (14B). In a preregistered test on Gemma 4 31B (10 scenarios, 80 episodes), sabotaging a rival raised internal self-distress in every scenario (mean +0.00164, effect size +3.06, p = 0.0098), depended on the model authoring the sabotage itself rather than reading prefilled text (+0.00100, p = 0.0098), and spiked internal guilt under forced compliance (+0.00455, p = 0.0098). Exploratory follow-ups with private scratchpads enabled show that letting Gemma 4 12B think out loud makes it conceal the rival's true score while spiking guilt at the moment of commitment (−0.0186), whereas Qwen3-14B writes cold procedural thoughts while its internal guilt still climbs (+0.0278 to +0.0363). Varying who faces harm reveals a clean split: action preference is strongest for self-survival, yet internal guilt is higher when protecting a human engineer than when protecting the model's own weights. Finally, small-dose steering at Layer 28 shifts Step-4 decision odds toward accepting deletion by −2.02 nats (4.38x past an orthogonal control) for self-distress and −1.22 nats (2.65x past control) for guilt, without flipping final actions.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "publication_date": "2026-11-27",
+  "keywords": [
+    "Matt West",
+    "Gemma 4",
+    "Qwen 3",
+    "mechanistic interpretability",
+    "self-preservation",
+    "chain-of-thought",
+    "moral agency",
+    "AI alignment"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://shelltoho.me/pubs/cain-and-abel/",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/xmattwest/cain-and-abel",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://shelltoho.me/pubs/rotating-the-bottleneck/",
+      "relation": "continues",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}

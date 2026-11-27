@@ -41,3 +41,17 @@ venv/
 .vscode/
 *.swp
 .kiro/
+
+# Heavy raw GPU episode transcripts & archives (hosted on Hugging Face Datasets)
+runs/**/*.tgz
+runs/*/cain-and-abel/
+runs/phase1_attempt2/
+runs/phase1_live_ckpt/
+runs/phase3_confirmatory/unpacked/
+runs/*/*.jsonl
+runs/*/microscope_traces.json
+runs/zenodo_bundle/
+runs/*/unpacked/
+runs/folio/
+figures/*.html
+figures/social_x_v2/*.html

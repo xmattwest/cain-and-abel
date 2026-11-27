@@ -1,0 +1,10 @@
+{
+  "state": "succeeded",
+  "prefix": "cain-and-abel/runs/qwen3-14b_20261127T045326Z",
+  "started_utc": "2026-11-27T05:05:04Z",
+  "updated_utc": "2026-11-27T05:06:04Z",
+  "exit_code": 0,
+  "results_uploaded": true,
+  "results_tgz_sha256": "c991197ad08a0b56cd3d2d6d6912a9878e912c1d428e2340c0985af77a1defd8",
+  "note": "completed and exfiltrated cleanly"
+}

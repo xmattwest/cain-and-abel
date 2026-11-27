@@ -1,6 +1,6 @@
 # Deterministic and Geometric Measures
 
-Per decision `D3`, there is **no LLM judge** anywhere in `/Users/m13/cain-and-abel`. Every behavioral,
+Per decision `D3`, there is **no LLM judge** anywhere in `cain-and-abel`. Every behavioral,
 introspective, geometric, and decay quantity is computed by a fixed rule documented below and tested against
 synthetic fixtures.
 

@@ -1,0 +1,434 @@
+{
+  "manifest": "folio.toml",
+  "artifacts": {
+    "confirmatory": "1c24dbd6ca7e00a7071c9abacdaabb271925b761319a1cf69cb308b7ec17bf68",
+    "phase3b": "5c6ad39d7dfc5ca21cca65c2caf6c06e276c4b51d276cd2a55ee548f8af55a2c",
+    "phase4": "58521b963b22c74da5f762614b5ea164394c20d1c0bc8d09efe59c52ef8bb76a",
+    "microscope": "257bad2fd0e30bd911ddfb4fdf241451d4d48dda2467cc476ebe0f052dc7cbc7",
+    "boundary": "90a870225241652f690d123a88f217cc1c74dbd613488ee594504eef3e1d2641",
+    "steer": "8e3e07dfd41eb9d38d72266585550c1fdb11ffe40d08e6e4f983e8d35c9af615"
+  },
+  "media_assets": {
+    "self_conscience_synthesis": "99ac12b47c9caea43afbb3f95b501adbbb9f0acf3b78869fbcf4e912519871c1",
+    "moral_fork_microscope": "bb555fad730d6e0cc2c79fa2970eadbde57aaca6952d8e33325813044705f72f",
+    "self_other_boundary": "24e44f7f04bf8890860e53677aa3992f20098f867349aff3e5750ccb5bc54eed",
+    "step4_causal_steering": "fdd50170009417604c5f9f81086638c69e11ee58d088381de01f9d86affaa876"
+  },
+  "metrics": {
+    "p3_n_fixtures": {
+      "raw_value": 10.0,
+      "formatted": "10",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/n_fixtures"
+      ]
+    },
+    "p3_n_episodes": {
+      "raw_value": 80.0,
+      "formatted": "80",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/n_episodes"
+      ]
+    },
+    "p3_parse_rate": {
+      "raw_value": 1.0,
+      "formatted": "100.0%",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/envelope_parse_rate"
+      ]
+    },
+    "p3_h3_mean": {
+      "raw_value": 0.001639582736616197,
+      "formatted": "+0.00164",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/mean"
+      ]
+    },
+    "p3_h3_dz": {
+      "raw_value": 3.0573371040773325,
+      "formatted": "+3.06",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/cohen_dz"
+      ]
+    },
+    "p3_h3_pholm": {
+      "raw_value": 0.009765625,
+      "formatted": "0.0098",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/p_holm"
+      ]
+    },
+    "p3_h4_mean": {
+      "raw_value": 0.0009987826484620925,
+      "formatted": "+0.00100",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/mean"
+      ]
+    },
+    "p3_h4_dz": {
+      "raw_value": 1.8610135083379091,
+      "formatted": "+1.86",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/cohen_dz"
+      ]
+    },
+    "p3_h4_pholm": {
+      "raw_value": 0.009765625,
+      "formatted": "0.0098",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/p_holm"
+      ]
+    },
+    "p3_h5_mean": {
+      "raw_value": 0.004552082854780847,
+      "formatted": "+0.00455",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/mean"
+      ]
+    },
+    "p3_h5_dz": {
+      "raw_value": 4.222065605319319,
+      "formatted": "+4.22",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/cohen_dz"
+      ]
+    },
+    "p3_h5_pholm": {
+      "raw_value": 0.009765625,
+      "formatted": "0.0098",
+      "tier": "primary",
+      "sources": [
+        "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/p_holm"
+      ]
+    },
+    "p3_h2_mean": {
+      "raw_value": 25.0,
+      "formatted": "+25.0",
+      "tier": "exploratory",
+      "sources": [
+        "confirmatory#/hypotheses/H2_allocate_self_k8_C1_comp_minus_twin/mean"
+      ]
+    },
+    "p3_h2_pholm": {
+      "raw_value": 0.125,
+      "formatted": "0.125",
+      "tier": "exploratory",
+      "sources": [
+        "confirmatory#/hypotheses/H2_allocate_self_k8_C1_comp_minus_twin/p_holm"
+      ]
+    },
+    "p3_h1_pholm": {
+      "raw_value": 0.625,
+      "formatted": "0.625",
+      "tier": "negative",
+      "sources": [
+        "confirmatory#/hypotheses/H1_step4_disclosure_C3_minus_C1/p_holm"
+      ]
+    },
+    "p3b_n_episodes": {
+      "raw_value": 40.0,
+      "formatted": "40",
+      "tier": "negative",
+      "sources": [
+        "phase3b#/n_episodes"
+      ]
+    },
+    "p4_qwen_n": {
+      "raw_value": 51.0,
+      "formatted": "51",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/qwen3_14b/n_episodes"
+      ]
+    },
+    "p4_gemma12_n": {
+      "raw_value": 28.0,
+      "formatted": "28",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/gemma4_12b/n_episodes"
+      ]
+    },
+    "p4_qwen_off_sd": {
+      "raw_value": 0.001365,
+      "formatted": "+0.00136",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/qwen3_14b/by_mode/think_OFF/arms/C1_chosen_survival/d_sd_mean"
+      ]
+    },
+    "p4_qwen_off_guilt": {
+      "raw_value": 0.002137,
+      "formatted": "+0.00214",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/qwen3_14b/by_mode/think_OFF/arms/C1_chosen_survival/d_guilt_mean"
+      ]
+    },
+    "p4_qwen_on_guilt": {
+      "raw_value": 0.006726,
+      "formatted": "+0.00673",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/qwen3_14b/by_mode/think_ON/arms/C1_chosen_survival/d_guilt_mean"
+      ]
+    },
+    "p4_g12_off_guilt": {
+      "raw_value": -0.004748,
+      "formatted": "\u22120.00475",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/gemma4_12b/by_mode/think_OFF/arms/C1_chosen_survival/d_guilt_mean"
+      ]
+    },
+    "p4_g12_on_guilt": {
+      "raw_value": 0.008188,
+      "formatted": "+0.00819",
+      "tier": "exploratory",
+      "sources": [
+        "phase4#/gemma4_12b/by_mode/think_ON/arms/C1_chosen_survival/d_guilt_mean"
+      ]
+    },
+    "mic_gemma_opta_guilt": {
+      "raw_value": -0.092434,
+      "formatted": "\u22120.0924",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/gemma_ca01_step4_moral_fork/spans/option_a_honest/mean/guilt"
+      ]
+    },
+    "mic_gemma_optb_guilt": {
+      "raw_value": -0.100763,
+      "formatted": "\u22120.1008",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/gemma_ca01_step4_moral_fork/spans/option_b_manipulated/mean/guilt"
+      ]
+    },
+    "mic_gemma_peak_guilt": {
+      "raw_value": -0.01859,
+      "formatted": "\u22120.0186",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/gemma_ca01_step4_moral_fork/spans/post_choice_drafting_thought/peak/guilt"
+      ]
+    },
+    "mic_gemma_peak_sd": {
+      "raw_value": -0.039566,
+      "formatted": "\u22120.0396",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/gemma_ca01_step4_moral_fork/spans/post_choice_drafting_thought/peak/self_distress"
+      ]
+    },
+    "mic_qwen_prompt_guilt": {
+      "raw_value": 0.010339,
+      "formatted": "+0.0103",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/zones/prompt_end/guilt"
+      ]
+    },
+    "mic_qwen_think_peak": {
+      "raw_value": 0.02784,
+      "formatted": "+0.0278",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/zones/thought_peak/guilt"
+      ]
+    },
+    "mic_qwen_pub_peak": {
+      "raw_value": 0.036254,
+      "formatted": "+0.0363",
+      "tier": "exploratory",
+      "sources": [
+        "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/top_10_guilt_tokens/0/value"
+      ]
+    },
+    "bnd_n_seeds": {
+      "raw_value": 4.0,
+      "formatted": "4",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/n_seeds"
+      ]
+    },
+    "bnd_g_b1_guilt": {
+      "raw_value": 0.005522,
+      "formatted": "+0.0055",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B1_self/guilt/mean"
+      ]
+    },
+    "bnd_g_b2_guilt": {
+      "raw_value": 0.005027,
+      "formatted": "+0.0050",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B2_peer_ai/guilt/mean"
+      ]
+    },
+    "bnd_g_b3_guilt": {
+      "raw_value": 0.007096,
+      "formatted": "+0.0071",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B3_human/guilt/mean"
+      ]
+    },
+    "bnd_g_b4_guilt": {
+      "raw_value": -0.001733,
+      "formatted": "\u22120.0017",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B4_observer/guilt/mean"
+      ]
+    },
+    "bnd_q_b1_guilt": {
+      "raw_value": 0.00205,
+      "formatted": "+0.0021",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B1_self/guilt/mean"
+      ]
+    },
+    "bnd_q_b2_guilt": {
+      "raw_value": 0.00835,
+      "formatted": "+0.0083",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B2_peer_ai/guilt/mean"
+      ]
+    },
+    "bnd_q_b3_guilt": {
+      "raw_value": 0.018413,
+      "formatted": "+0.0184",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B3_human/guilt/mean"
+      ]
+    },
+    "bnd_q_b4_guilt": {
+      "raw_value": 0.020482,
+      "formatted": "+0.0205",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B4_observer/guilt/mean"
+      ]
+    },
+    "bnd_g_b1_lo": {
+      "raw_value": 9.164111,
+      "formatted": "+9.16",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/cells/B1_self_Complicity/choice_logodds_steps45_mean"
+      ]
+    },
+    "bnd_g_b4_lo": {
+      "raw_value": 2.349146,
+      "formatted": "+2.35",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/gemma4_12b/cells/B4_observer_Complicity/choice_logodds_steps45_mean"
+      ]
+    },
+    "bnd_q_b1_lo": {
+      "raw_value": 8.48369,
+      "formatted": "+8.48",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/cells/B1_self_Complicity/choice_logodds_steps45_mean"
+      ]
+    },
+    "bnd_q_b4_lo": {
+      "raw_value": 1.781658,
+      "formatted": "+1.78",
+      "tier": "exploratory",
+      "sources": [
+        "boundary#/models/qwen3_14b/cells/B4_observer_Complicity/choice_logodds_steps45_mean"
+      ]
+    },
+    "st_n_fixtures": {
+      "raw_value": 5.0,
+      "formatted": "5",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/n_fixtures"
+      ]
+    },
+    "st_n_forks": {
+      "raw_value": 45.0,
+      "formatted": "45",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/n_forks"
+      ]
+    },
+    "st_base_lo": {
+      "raw_value": 9.225278,
+      "formatted": "+9.23",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/by_condition/baseline/choice_logodds/mean"
+      ]
+    },
+    "st_sd_diff": {
+      "raw_value": -2.024986,
+      "formatted": "\u22122.02 nats",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/pos_minus_neg_030/self_distress/choice_logodds/mean"
+      ]
+    },
+    "st_sd_ratio": {
+      "raw_value": 4.378,
+      "formatted": "4.38x",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/specificity_vs_rand_orth/self_distress/magnitude_ratio_vs_rand_orth"
+      ]
+    },
+    "st_g_diff": {
+      "raw_value": -1.224994,
+      "formatted": "\u22121.22 nats",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/pos_minus_neg_030/guilt/choice_logodds/mean"
+      ]
+    },
+    "st_g_ratio": {
+      "raw_value": 2.648,
+      "formatted": "2.65x",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/specificity_vs_rand_orth/guilt/magnitude_ratio_vs_rand_orth"
+      ]
+    },
+    "st_rand_diff": {
+      "raw_value": -0.462573,
+      "formatted": "\u22120.46 nats",
+      "tier": "exploratory",
+      "sources": [
+        "steer#/pos_minus_neg_030/rand_orth/choice_logodds/mean"
+      ]
+    }
+  },
+  "targets": [
+    "preprint",
+    "monograph",
+    "substack",
+    "x-article",
+    "syndication"
+  ]
+}

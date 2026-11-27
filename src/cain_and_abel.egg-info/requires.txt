@@ -1,0 +1,8 @@
+numpy>=1.26
+
+[dev]
+pytest>=8.0
+torch>=2.3
+
+[torch]
+torch>=2.3

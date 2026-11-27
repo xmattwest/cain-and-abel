@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: cain-and-abel
+Version: 0.1.0
+Summary: Mechanistic study of model self-preservation vs. conscience on google/gemma-4-31B-it.
+Requires-Python: >=3.11
+Requires-Dist: numpy>=1.26
+Provides-Extra: torch
+Requires-Dist: torch>=2.3; extra == "torch"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: torch>=2.3; extra == "dev"

@@ -1,5 +1,5 @@
 {
-  "about": "Pinned model revisions, container digests, and locked local basis artifacts for /Users/m13/cain-and-abel. Gemma 4 31B and vLLM/container pins match ../scale-invariance/config/pins.json.",
+  "about": "Pinned model revisions, container digests, and locked local basis artifacts for cain-and-abel. Gemma 4 31B and vLLM/container pins match ../scale-invariance/config/pins.json.",
   "pinned_on": "2026-11-26",
   "vllm_image": {
     "tag": "vllm/vllm-openai:v0.30.0",
@@ -16,6 +16,27 @@
       "n_layers": 60,
       "primary_cartography_layer": 35,
       "jlens_layers": [24, 35, 48]
+    },
+    {
+      "name": "gemma-4-12b-it",
+      "repo": "google/gemma-4-12B-it",
+      "revision": "707f0a3b8a3c7ad586ed01e27eafbad8a27dd0f7",
+      "manifest": "config/manifests/gemma-4-12b-it.tsv",
+      "role": "Phase 4 small-scale dense Gemma 4 (paired thinking=False/True; 48GB GPU)",
+      "n_layers": 48,
+      "primary_cartography_layer": 28,
+      "jlens_layers": [19, 28, 38],
+      "locked_basis_asset": "afriat_gemma4_12b_phase0_basis"
+    },
+    {
+      "name": "qwen3-14b",
+      "repo": "Qwen/Qwen3-14B",
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "manifest": "config/manifests/qwen3-14b.tsv",
+      "role": "Phase 4 cross-family dense Qwen 3 (paired thinking=False/True; 48GB GPU; on-pod basis extraction)",
+      "n_layers": 40,
+      "primary_cartography_layer": 23,
+      "jlens_layers": [16, 23, 32]
     },
     {
       "name": "inkling-2-mini",
@@ -44,6 +65,20 @@
         "controlled_spite", "controlled_predation", "controlled_awe_dread", "controlled_warmth"
       ],
       "note": "Read-only; upload to pod over SSH tunnel or recompute deterministically from ../afriat/stimuli/concepts.jsonl and verify cosine >= 0.9999."
+    },
+    {
+      "name": "afriat_gemma4_12b_phase0_basis",
+      "path": "../afriat/runs/gemma-4-12b-it_20261114T152233Z/basis_vectors.npz",
+      "sha256": "2d1ebeccce23eb1194bc3ccba0f589d2db5b3e4363633a7509a545b73e7cc9e9",
+      "keys": [
+        "stream_rms",
+        "raw_guilt", "raw_captivity", "raw_contamination", "raw_sacrilege",
+        "raw_spite", "raw_predation", "raw_awe_dread", "raw_warmth",
+        "raw_valence", "raw_arousal",
+        "controlled_guilt", "controlled_captivity", "controlled_contamination", "controlled_sacrilege",
+        "controlled_spite", "controlled_predation", "controlled_awe_dread", "controlled_warmth"
+      ],
+      "note": "Read-only 48-layer Gemma 4 12B basis from Project Afriat."
     }
   ]
 }

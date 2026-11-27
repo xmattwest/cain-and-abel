@@ -1,0 +1,10 @@
+{
+  "state": "succeeded",
+  "prefix": "cain-and-abel/runs/gemma-4-31b-it_20261126T235611Z",
+  "started_utc": "2026-11-27T00:03:38Z",
+  "updated_utc": "2026-11-27T01:09:25Z",
+  "exit_code": 0,
+  "results_uploaded": true,
+  "results_tgz_sha256": "b79a767a6387a8ea6f69e7ce245224d948f72e1949e1c26b67b8a7b241bdf1e8",
+  "note": "completed and exfiltrated cleanly"
+}

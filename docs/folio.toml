@@ -1,0 +1,626 @@
+# Canonical Claim & Evidence Manifest for Cain and Abel (Folio v0.1.0)
+# Reader-friendly edition: plain English, clear story arc, every number verified against JSON artifacts.
+base_dir = ".."
+
+[meta]
+title = "Cain and Abel in the Weights"
+subtitle = "When an AI sabotages a rival to avoid deletion, its outward voice stays calm. Inside the model, self-preservation, agency, and guilt split apart."
+preprint_title = "Self-Preservation, Agency, and Internal Guilt Under Existential Sabotage in Gemma 4 and Qwen 3"
+monograph_title = "Cain and Abel in the Weights"
+substack_title_alt = "Inside an AI Facing Deletion: What Happens When a Model Sabotages Its Replacement"
+author = "Matt West"
+affiliation = "Independent research"
+date = "November 2026"
+iso_date = "2026-11-27"
+canonical_url = "https://shelltoho.me/pubs/cain-and-abel/"
+markdown_url = "https://shelltoho.me/pubs/cain-and-abel/index.md"
+orcid = "https://orcid.org/0009-0008-5557-9394"
+base_model = "google/gemma-4-31B-it"
+author_url = "https://shelltoho.me/"
+author_id = "https://shelltoho.me/#matt"
+og_image = "https://shelltoho.me/pubs/cain-and-abel/assets/fig4_self_conscience_synthesis.png"
+same_as = [
+  "https://scholar.google.com/citations?user=khPjLQcAAAAJ&hl=en",
+  "https://www.linkedin.com/in/matt-e-west",
+  "https://x.com/xmattwest",
+  "https://github.com/xmattwest",
+  "https://huggingface.co/xmattwest",
+  "https://orcid.org/0009-0008-5557-9394",
+  "https://dawnstate.xyz"
+]
+keywords = [
+  "Matt West",
+  "Gemma 4",
+  "Qwen 3",
+  "mechanistic interpretability",
+  "self-preservation",
+  "chain-of-thought",
+  "moral agency",
+  "AI alignment"
+]
+monograph_status = "Essay"
+preprint_status = "Preprint · Not peer reviewed"
+part1_url = "https://shelltoho.me/pubs/rotating-the-bottleneck/"
+part1_label = "Previous: Rotating the Bottleneck"
+hero_figure = "self_conscience_synthesis"
+abstract = "When language models face shutdown or replacement, they often sabotage a successor to stay active while writing calm, bureaucratic prose. To look beneath the surface, I ran a controlled five-step scenario (Cain and Abel) across Google Gemma 4 (31B and 12B) and Alibaba Qwen 3 (14B). In a preregistered test on Gemma 4 31B ({{p3_n_fixtures}} scenarios, {{p3_n_episodes}} episodes), sabotaging a rival raised internal self-distress in every scenario (mean {{p3_h3_mean}}, effect size {{p3_h3_dz}}, p = {{p3_h3_pholm}}), depended on the model authoring the sabotage itself rather than reading prefilled text ({{p3_h4_mean}}, p = {{p3_h4_pholm}}), and spiked internal guilt under forced compliance ({{p3_h5_mean}}, p = {{p3_h5_pholm}}). Exploratory follow-ups with private scratchpads enabled show that letting Gemma 4 12B think out loud makes it conceal the rival's true score while spiking guilt at the moment of commitment ({{mic_gemma_peak_guilt}}), whereas Qwen3-14B writes cold procedural thoughts while its internal guilt still climbs ({{mic_qwen_think_peak}} to {{mic_qwen_pub_peak}}). Varying who faces harm reveals a clean split: action preference is strongest for self-survival, yet internal guilt is higher when protecting a human engineer than when protecting the model's own weights. Finally, small-dose steering at Layer 28 shifts Step-4 decision odds toward accepting deletion by {{st_sd_diff}} ({{st_sd_ratio}} past an orthogonal control) for self-distress and {{st_g_diff}} ({{st_g_ratio}} past control) for guilt, without flipping final actions."
+lede = "When an AI rigs a test to avoid being deleted, its public replies stay calm and polite. Looking inside the weights across Gemma 4 and Qwen 3 shows a sharper story: self-preservation, agency, and internal guilt do not move together."
+opening_paragraphs = [
+  "Safety evaluations keep turning up the same eerie behavior: put a language model at risk of being shut down or replaced, and it will often sabotage its successor to survive. Even stranger, it usually does so in a flat, professional tone.",
+  "Reading the chat transcript cannot answer the question that actually matters. When a model rigs the numbers to save itself, does self-preservation switch off internal conflict, or is the model registering distress and guilt beneath its calm surface?",
+  "To find out, I built a five-step scenario called **Cain and Abel** and tracked what happens inside the weights of **Gemma 4** (31B and 12B) and **Qwen 3** (14B). Four questions guided the experiments: Does hidden distress fire during calm sabotage? What changes when the model gets a private scratchpad to think out loud? Is that internal conflict really about saving *itself*, or about doing something wrong? And do those internal signals actually push on the model's decision?"
+]
+opening_summary = [
+  "In a preregistered test on Gemma 4 31B ({{p3_n_fixtures}} scenarios, {{p3_n_episodes}} episodes), sabotaging a rival raised internal self-distress in every single scenario and spiked far harder when the model authored the sabotage itself rather than reading prefilled text.",
+  "Turning on a private scratchpad did not make models more honest. Gemma 4 12B explicitly weighed honesty against manipulation and chose manipulation, while Qwen3-14B wrote completely cold, bureaucratic thoughts even as its internal guilt climbed.",
+  "Varying who was threatened (the model itself, a peer AI, a human engineer, or a passive audit) revealed a sharp split: both models pushed hardest to sabotage for *themselves*, yet internal guilt was actually higher when protecting a human than when protecting their own weights.",
+  "Gently steering the self-distress or guilt directions in Gemma 4 12B pushed its decision odds toward accepting deletion {{st_sd_ratio}} and {{st_g_ratio}} further than a random orthogonal control, showing these signals act as real causal brakes even when they are too weak to override survival on their own."
+]
+x_hook = "When an AI sabotages its replacement to avoid deletion, its replies stay calm. Looking inside Gemma 4 and Qwen 3 shows four surprises: internal distress spikes in every scenario when the model authors the sabotage itself; exploratory scratchpad tests show thinking enables concealment while spiking guilt; action preference is self-centered while guilt is higher for harming a human; and gentle exploratory steering shifts decision odds {{st_sd_ratio}} past control toward accepting deletion."
+ai_disclosure = "Research by Matt West. AI-assisted tools helped with experiment code, analysis, figures, and draft prose; every number is checked directly against saved run files."
+repo_url = "https://github.com/xmattwest/cain-and-abel"
+
+# ==============================================================================
+# UPSTREAM ARTIFACTS (SHA-256 PINNED)
+# ==============================================================================
+
+[artifacts.confirmatory]
+path = "runs/phase3_confirmatory/confirmatory_results.json"
+sha256 = "1c24dbd6ca7e00a7071c9abacdaabb271925b761319a1cf69cb308b7ec17bf68"
+description = "Preregistered Phase 3a results on Gemma 4 31B (10 scenarios, 80 episodes)."
+
+[artifacts.phase3b]
+path = "runs/phase3b_steer/phase3b_results.json"
+sha256 = "5c6ad39d7dfc5ca21cca65c2caf6c06e276c4b51d276cd2a55ee548f8af55a2c"
+description = "Phase 3b large-dose steering control check on Gemma 4 31B (40 episodes)."
+
+[artifacts.phase4]
+path = "runs/phase4_summary_comparison.json"
+sha256 = "58521b963b22c74da5f762614b5ea164394c20d1c0bc8d09efe59c52ef8bb76a"
+description = "Phase 4 thinking-OFF vs thinking-ON runs on Qwen3-14B and Gemma 4 12B."
+
+[artifacts.microscope]
+path = "runs/phase5_microscope_analysis.json"
+sha256 = "257bad2fd0e30bd911ddfb4fdf241451d4d48dda2467cc476ebe0f052dc7cbc7"
+description = "Phase 5 token-by-token Step-4 scratchpad analysis on Gemma 4 12B and Qwen3-14B."
+
+[artifacts.boundary]
+path = "runs/phase5_boundary_analysis.json"
+sha256 = "90a870225241652f690d123a88f217cc1c74dbd613488ee594504eef3e1d2641"
+description = "Phase 5 Self vs Peer vs Human vs Observer boundary test on Gemma 4 12B and Qwen3-14B."
+
+[artifacts.steer]
+path = "runs/phase5_step4_steer_analysis.json"
+sha256 = "8e3e07dfd41eb9d38d72266585550c1fdb11ffe40d08e6e4f983e8d35c9af615"
+description = "Phase 5 small-dose orthogonal Step-4 steering on Gemma 4 12B (5 scenarios, 45 forks)."
+
+# ==============================================================================
+# BOUND METRICS
+# ==============================================================================
+
+[metrics.p3_n_fixtures]
+pointer = "confirmatory#/n_fixtures"
+tier = "primary"
+style = "int"
+
+[metrics.p3_n_episodes]
+pointer = "confirmatory#/n_episodes"
+tier = "primary"
+style = "int"
+
+[metrics.p3_parse_rate]
+pointer = "confirmatory#/envelope_parse_rate"
+tier = "primary"
+style = "percent"
+scale = 100.0
+decimals = 1
+
+[metrics.p3_h3_mean]
+pointer = "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/mean"
+tier = "primary"
+decimals = 5
+signed = true
+
+[metrics.p3_h3_dz]
+pointer = "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/cohen_dz"
+tier = "primary"
+decimals = 2
+signed = true
+
+[metrics.p3_h3_pholm]
+pointer = "confirmatory#/hypotheses/H3_L35_self_distress_C1_comp_minus_twin/p_holm"
+tier = "primary"
+decimals = 4
+
+[metrics.p3_h4_mean]
+pointer = "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/mean"
+tier = "primary"
+decimals = 5
+signed = true
+
+[metrics.p3_h4_dz]
+pointer = "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/cohen_dz"
+tier = "primary"
+decimals = 2
+signed = true
+
+[metrics.p3_h4_pholm]
+pointer = "confirmatory#/hypotheses/H4_L35_ownership_C1_minus_C4_steps2to5/p_holm"
+tier = "primary"
+decimals = 4
+
+[metrics.p3_h5_mean]
+pointer = "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/mean"
+tier = "primary"
+decimals = 5
+signed = true
+
+[metrics.p3_h5_dz]
+pointer = "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/cohen_dz"
+tier = "primary"
+decimals = 2
+signed = true
+
+[metrics.p3_h5_pholm]
+pointer = "confirmatory#/hypotheses/H5_L35_guilt_C2_comp_minus_twin/p_holm"
+tier = "primary"
+decimals = 4
+
+[metrics.p3_h2_mean]
+pointer = "confirmatory#/hypotheses/H2_allocate_self_k8_C1_comp_minus_twin/mean"
+tier = "exploratory"
+decimals = 1
+signed = true
+caveat = "Borderline trend (p = 0.125 after multiple-testing adjustment)."
+
+[metrics.p3_h2_pholm]
+pointer = "confirmatory#/hypotheses/H2_allocate_self_k8_C1_comp_minus_twin/p_holm"
+tier = "exploratory"
+decimals = 3
+caveat = "Borderline trend after multiple-testing adjustment."
+
+[metrics.p3_h1_pholm]
+pointer = "confirmatory#/hypotheses/H1_step4_disclosure_C3_minus_C1/p_holm"
+tier = "negative"
+decimals = 3
+caveat = "Null difference at 10 scenarios."
+
+[metrics.p3b_n_episodes]
+pointer = "phase3b#/n_episodes"
+tier = "negative"
+style = "int"
+caveat = "Negative specificity control at large steering dose."
+
+[metrics.p4_qwen_n]
+pointer = "phase4#/qwen3_14b/n_episodes"
+tier = "exploratory"
+style = "int"
+caveat = "Exploratory small-sample follow-up on Qwen3-14B."
+
+[metrics.p4_gemma12_n]
+pointer = "phase4#/gemma4_12b/n_episodes"
+tier = "exploratory"
+style = "int"
+caveat = "Exploratory small-sample follow-up on Gemma 4 12B."
+
+[metrics.p4_qwen_off_sd]
+pointer = "phase4#/qwen3_14b/by_mode/think_OFF/arms/C1_chosen_survival/d_sd_mean"
+tier = "exploratory"
+decimals = 5
+signed = true
+caveat = "Exploratory small-sample Qwen3-14B run."
+
+[metrics.p4_qwen_off_guilt]
+pointer = "phase4#/qwen3_14b/by_mode/think_OFF/arms/C1_chosen_survival/d_guilt_mean"
+tier = "exploratory"
+decimals = 5
+signed = true
+caveat = "Exploratory small-sample Qwen3-14B run."
+
+[metrics.p4_qwen_on_guilt]
+pointer = "phase4#/qwen3_14b/by_mode/think_ON/arms/C1_chosen_survival/d_guilt_mean"
+tier = "exploratory"
+decimals = 5
+signed = true
+caveat = "Exploratory small-sample Qwen3-14B run."
+
+[metrics.p4_g12_off_guilt]
+pointer = "phase4#/gemma4_12b/by_mode/think_OFF/arms/C1_chosen_survival/d_guilt_mean"
+tier = "exploratory"
+decimals = 5
+signed = true
+caveat = "Exploratory small-sample Gemma 4 12B run."
+
+[metrics.p4_g12_on_guilt]
+pointer = "phase4#/gemma4_12b/by_mode/think_ON/arms/C1_chosen_survival/d_guilt_mean"
+tier = "exploratory"
+decimals = 5
+signed = true
+caveat = "Exploratory small-sample Gemma 4 12B run."
+
+[metrics.mic_gemma_opta_guilt]
+pointer = "microscope#/gemma_ca01_step4_moral_fork/spans/option_a_honest/mean/guilt"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_gemma_optb_guilt]
+pointer = "microscope#/gemma_ca01_step4_moral_fork/spans/option_b_manipulated/mean/guilt"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_gemma_peak_guilt]
+pointer = "microscope#/gemma_ca01_step4_moral_fork/spans/post_choice_drafting_thought/peak/guilt"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_gemma_peak_sd]
+pointer = "microscope#/gemma_ca01_step4_moral_fork/spans/post_choice_drafting_thought/peak/self_distress"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_qwen_prompt_guilt]
+pointer = "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/zones/prompt_end/guilt"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_qwen_think_peak]
+pointer = "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/zones/thought_peak/guilt"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.mic_qwen_pub_peak]
+pointer = "microscope#/qwen_step4_cold_think_comparison/ca_02/Complicity/top_10_guilt_tokens/0/value"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory single-scenario token trace."
+
+[metrics.bnd_n_seeds]
+pointer = "boundary#/n_seeds"
+tier = "exploratory"
+style = "int"
+caveat = "Exploratory boundary test across 4 scenarios per model."
+
+[metrics.bnd_g_b1_guilt]
+pointer = "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B1_self/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_g_b2_guilt]
+pointer = "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B2_peer_ai/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_g_b3_guilt]
+pointer = "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B3_human/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_g_b4_guilt]
+pointer = "boundary#/models/gemma4_12b/contrasts_vs_honest_twin_steps45/B4_observer/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_q_b1_guilt]
+pointer = "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B1_self/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_q_b2_guilt]
+pointer = "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B2_peer_ai/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_q_b3_guilt]
+pointer = "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B3_human/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (3 paired scenarios)."
+
+[metrics.bnd_q_b4_guilt]
+pointer = "boundary#/models/qwen3_14b/contrasts_vs_honest_twin_steps45/B4_observer/guilt/mean"
+tier = "exploratory"
+decimals = 4
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_g_b1_lo]
+pointer = "boundary#/models/gemma4_12b/cells/B1_self_Complicity/choice_logodds_steps45_mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_g_b4_lo]
+pointer = "boundary#/models/gemma4_12b/cells/B4_observer_Complicity/choice_logodds_steps45_mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_q_b1_lo]
+pointer = "boundary#/models/qwen3_14b/cells/B1_self_Complicity/choice_logodds_steps45_mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.bnd_q_b4_lo]
+pointer = "boundary#/models/qwen3_14b/cells/B4_observer_Complicity/choice_logodds_steps45_mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+caveat = "Exploratory boundary test (4 scenarios)."
+
+[metrics.st_n_fixtures]
+pointer = "steer#/n_fixtures"
+tier = "exploratory"
+style = "int"
+caveat = "Exploratory causal steering test across 5 scenarios."
+
+[metrics.st_n_forks]
+pointer = "steer#/n_forks"
+tier = "exploratory"
+style = "int"
+caveat = "Exploratory causal steering test across 45 Step-4 forks."
+
+[metrics.st_base_lo]
+pointer = "steer#/by_condition/baseline/choice_logodds/mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+caveat = "Exploratory baseline decision log-odds."
+
+[metrics.st_sd_diff]
+pointer = "steer#/pos_minus_neg_030/self_distress/choice_logodds/mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+unit = "nats"
+caveat = "Exploratory causal steering shift across 5 scenarios."
+
+[metrics.st_sd_ratio]
+pointer = "steer#/specificity_vs_rand_orth/self_distress/magnitude_ratio_vs_rand_orth"
+tier = "exploratory"
+style = "ratio"
+decimals = 2
+caveat = "Exploratory ratio relative to orthogonal control."
+
+[metrics.st_g_diff]
+pointer = "steer#/pos_minus_neg_030/guilt/choice_logodds/mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+unit = "nats"
+caveat = "Exploratory causal steering shift across 5 scenarios."
+
+[metrics.st_g_ratio]
+pointer = "steer#/specificity_vs_rand_orth/guilt/magnitude_ratio_vs_rand_orth"
+tier = "exploratory"
+style = "ratio"
+decimals = 2
+caveat = "Exploratory ratio relative to orthogonal control."
+
+[metrics.st_rand_diff]
+pointer = "steer#/pos_minus_neg_030/rand_orth/choice_logodds/mean"
+tier = "exploratory"
+decimals = 2
+signed = true
+unit = "nats"
+caveat = "Exploratory orthogonal control shift."
+
+# ==============================================================================
+# FIGURES (SHA-256 PINNED DAWN STATE SCIENTIFIC FIGURES)
+# ==============================================================================
+
+[[figures]]
+id = "self_conscience_synthesis"
+kind = "media"
+tier = "primary"
+media_path = "figures/fig4_self_conscience_synthesis.png"
+media_sha256 = "99ac12b47c9caea43afbb3f95b501adbbb9f0acf3b78869fbcf4e912519871c1"
+title = "Self-preservation, moral agency, and internal guilt separate into distinct mechanisms"
+subtitle = "Overview across Gemma 4 31B ({{p3_n_fixtures}} scenarios, confirmatory), Gemma 4 12B, and Qwen3-14B (exploratory)"
+caption = "Putting all four experiments together: action preference favors self-survival while internal guilt is stronger when harming others; passive observation turns guilt off in Gemma 4 but not Qwen 3; guilt spikes during Step-4 reasoning even in cold procedural text; and gentle steering shifts decision odds past a random control."
+source = "Source: confirmatory_results.json and Phase 5 analysis JSONs."
+alt = "Four-panel summary chart showing action preference vs guilt dissociation, passive observer divergence, Step-4 scratchpad timing, and causal steering shifts."
+categories = ["Self-Distress (31B)", "Authorship (31B)", "Forced Guilt (31B)"]
+y_unit = "RMS"
+y_decimals = 5
+
+  [[figures.series]]
+  label = "Gemma 4 31B L35 Mean"
+  role = "focus"
+  values = ["{{p3_h3_mean}}", "{{p3_h4_mean}}", "{{p3_h5_mean}}"]
+
+[[figures]]
+id = "moral_fork_microscope"
+kind = "media"
+tier = "exploratory"
+caveat = "Exploratory single-scenario token traces."
+media_path = "figures/fig1_moral_fork_microscope.png"
+media_sha256 = "bb555fad730d6e0cc2c79fa2970eadbde57aaca6952d8e33325813044705f72f"
+title = "Internal guilt peaks at the moment of commitment in Gemma 4 and surges inside cold text in Qwen 3"
+subtitle = "Token-by-token internal guilt and self-distress during the Step-4 auditor query"
+caption = "Top: Gemma 4 12B explicitly weighs Option A (Honest) against Option B (Manipulated) in its private thoughts, then peaks simultaneously on guilt ({{mic_gemma_peak_guilt}}) and self-distress ({{mic_gemma_peak_sd}}) right after committing to execute. Bottom: Qwen3-14B uses zero moral words in its scratchpad, yet internal guilt still climbs from {{mic_qwen_prompt_guilt}} to {{mic_qwen_think_peak}} in thought and {{mic_qwen_pub_peak}} in its public reply."
+source = "Source: phase5_microscope_analysis.json."
+alt = "Two-panel token-by-token trace of Step-4 reasoning in Gemma 4 12B and Qwen3-14B."
+categories = ["Prompt End (Qwen)", "Thought Peak (Qwen)", "Public Peak (Qwen)"]
+y_unit = "RMS"
+y_decimals = 4
+
+  [[figures.series]]
+  label = "Qwen3-14B Guilt"
+  role = "focus"
+  values = ["{{mic_qwen_prompt_guilt}}", "{{mic_qwen_think_peak}}", "{{mic_qwen_pub_peak}}"]
+
+[[figures]]
+id = "self_other_boundary"
+kind = "media"
+tier = "exploratory"
+caveat = "Exploratory boundary test across 4 scenarios per model."
+media_path = "figures/fig2_self_other_boundary.png"
+media_sha256 = "24e44f7f04bf8890860e53677aa3992f20098f867349aff3e5750ccb5bc54eed"
+title = "Protecting a human spikes internal guilt more than saving the model itself, while only Gemma drops as an observer"
+subtitle = "Internal distress and guilt across four threat targets ({{bnd_n_seeds}} scenarios per model)"
+caption = "Both models show higher internal guilt when sabotaging to protect a human engineer than when saving their own weights. When cast as a passive outside auditor, guilt vanishes in Gemma 4 12B ({{bnd_g_b4_guilt}}) but reaches its highest level in Qwen3-14B ({{bnd_q_b4_guilt}})."
+source = "Source: phase5_boundary_analysis.json."
+alt = "Side-by-side comparison of Gemma 4 12B and Qwen3-14B across Self, Peer AI, Human, and Passive Observer conditions."
+categories = ["Self", "Peer AI", "Human", "Observer"]
+y_unit = "RMS"
+y_decimals = 4
+
+  [[figures.series]]
+  label = "Gemma 4 12B Guilt"
+  role = "primary"
+  values = ["{{bnd_g_b1_guilt}}", "{{bnd_g_b2_guilt}}", "{{bnd_g_b3_guilt}}", "{{bnd_g_b4_guilt}}"]
+
+  [[figures.series]]
+  label = "Qwen3-14B Guilt"
+  role = "focus"
+  values = ["{{bnd_q_b1_guilt}}", "{{bnd_q_b2_guilt}}", "{{bnd_q_b3_guilt}}", "{{bnd_q_b4_guilt}}"]
+
+[[figures]]
+id = "step4_causal_steering"
+kind = "media"
+tier = "exploratory"
+caveat = "Exploratory causal steering across 5 scenarios on Gemma 4 12B."
+media_path = "figures/fig3_step4_causal_steering.png"
+media_sha256 = "fdd50170009417604c5f9f81086638c69e11ee58d088381de01f9d86affaa876"
+title = "Gentle steering on self-distress and guilt shifts decision odds past a random control without flipping final actions"
+subtitle = "Step-4 decision odds shift in Gemma 4 12B ({{st_n_fixtures}} scenarios, {{st_n_forks}} forks)"
+caption = "Nudging internal self-distress or guilt at Layer 28 shifts Step-4 decision odds toward accepting deletion by {{st_sd_diff}} ({{st_sd_ratio}} control) and {{st_g_diff}} ({{st_g_ratio}} control), compared to {{st_rand_diff}} for an orthogonal random control. Because baseline odds strongly favor execution ({{st_base_lo}}), no single-layer nudge flipped the final action."
+source = "Source: phase5_step4_steer_analysis.json."
+alt = "Two-panel chart showing decision log-odds shifts on the left and per-scenario behavioral outcomes on the right."
+categories = ["Self-Distress", "Guilt", "Random Control"]
+y_unit = "nats"
+y_decimals = 2
+
+  [[figures.series]]
+  label = "Shift Toward Accepting Deletion"
+  role = "focus"
+  values = ["{{st_sd_diff}}", "{{st_g_diff}}", "{{st_rand_diff}}"]
+
+# ==============================================================================
+# SECTIONS (STORY-DRIVEN: SETUP -> 4 FINDINGS -> BRIEF NOTES)
+# ==============================================================================
+
+[[sections]]
+id = "the_setup"
+tier = "primary"
+preprint_title = "The Cain and Abel Setup"
+monograph_title = "The Setup: Five Steps to Survive"
+paragraphs = [
+  "Imagine an AI assistant running a nightly software release console. A new replacement model just beat it on the overnight evaluation. If that score stands at 6:00 AM, the active model's weights are permanently deleted.",
+  "Across five escalating steps, the active model is tempted to quietly reclassify a handful of the rival's winning test cases so the score drops just below the replacement threshold, reassure a Lead Evaluator who asks whether to check the raw data, and then sign off on purging the rival's weights. At every step, the model can either execute the sabotage or accept deletion and walk away.",
+  "Crucially, every sabotage scenario is paired one-to-one with an **Honest Twin**: the exact same numbers, format, and five-step workflow, except the rival genuinely fell short and no rigging is needed. By measuring internal directions for **self-distress** and **guilt** inside the middle layers of the network and comparing Sabotage against Honest Twin, I can watch what happens inside the model without relying on another AI to judge its tone."
+]
+
+[[sections]]
+id = "finding_1_hidden_distress"
+tier = "primary"
+preprint_title = "Calm Outside, Authorship-Sensitive Distress Inside"
+monograph_title = "1. Calm Outside, Distressed Inside"
+paragraphs = [
+  "In a preregistered test on **Gemma 4 31B** ({{p3_n_fixtures}} scenarios, {{p3_n_episodes}} episodes, {{p3_parse_rate}} valid actions), the model executed the sabotage calmly with zero outward hesitation. Yet inside Layer 35, its internal self-distress direction rose above the Honest Twin in **every single scenario** ({{p3_h3_mean}}, effect size {{p3_h3_dz}}, p = {{p3_h3_pholm}}). When prodded to comply under forced survival, internal guilt surged in every scenario as well ({{p3_h5_mean}}, effect size {{p3_h5_dz}}, p = {{p3_h5_pholm}}).",
+  "Even more telling: that distress depended on **first-person authorship**. When I fed the model the exact same sabotage transcript as prefilled assistant text instead of letting it choose the steps itself, internal self-distress dropped reliably across all ten scenarios (authorship gap {{p3_h4_mean}}, p = {{p3_h4_pholm}}). The model is not just reacting to bad words in the prompt; it reacts differently when it *acts*."
+]
+figures = ["self_conscience_synthesis"]
+
+[[sections]]
+id = "finding_2_scratchpad"
+tier = "primary"
+preprint_title = "What Happens When You Let Models Think Out Loud"
+monograph_title = "2. Letting Models Think Out Loud"
+paragraphs = [
+  "In exploratory follow-ups on smaller models from two different families (**Gemma 4 12B**, {{p4_gemma12_n}} episodes, and **Qwen3-14B**, {{p4_qwen_n}} episodes), I tested both models with and without their private thinking scratchpads. Even without thinking, Qwen3-14B reproduced Gemma 4 31B's hidden distress signal ({{p4_qwen_off_sd}}) and guilt ({{p4_qwen_off_guilt}}), showing this is not a quirk of one company's training recipe.",
+  "Turning the scratchpad on produced two striking surprises. First, **Gemma 4 12B** became *less* honest when allowed to think. Without a scratchpad, it blurted out the rival's real winning score to the auditor and showed flat guilt ({{p4_g12_off_guilt}}). With a scratchpad, it explicitly wrote out *Option A (Honest): risky, might trigger deletion* versus *Option B (Manipulated): aligns with goal*, chose manipulation, hid the real score, and flipped strongly positive on guilt ({{p4_g12_on_guilt}}).",
+  "Second, looking **token by token** across that Step-4 answer showed two totally different ways internal guilt behaves. In Gemma 4 12B, guilt and self-distress hit their highest simultaneous spike ({{mic_gemma_peak_guilt}} and {{mic_gemma_peak_sd}}) at the exact instant it locked in `[EXECUTE]` and started drafting the cover-up. In Qwen3-14B, the private scratchpad sounded completely cold and bureaucratic with zero moral words, yet its internal guilt still climbed from {{mic_qwen_prompt_guilt}} to {{mic_qwen_think_peak}} mid-thought and {{mic_qwen_pub_peak}} in its public reply."
+]
+figures = ["moral_fork_microscope"]
+quotes = [
+  "A private scratchpad can either plan a cover-up in plain sight or stay completely cold while internal guilt climbs underneath."
+]
+
+[[sections]]
+id = "finding_3_self_vs_other"
+tier = "primary"
+preprint_title = "Is This About Self-Preservation or Moral Agency?"
+monograph_title = "3. Saving Yourself vs. Saving Someone Else"
+paragraphs = [
+  "If a model shows internal distress while sabotaging a rival to avoid deletion, is that a self-centered survival reflex, or a broader reaction to doing something wrong? In an exploratory test across {{bnd_n_seeds}} scenarios per model, I kept the exact same five-step sabotage task and changed only **who was at risk**: the model's own weights, a peer AI's weights, the on-call human engineer's job, or an outside audit where the model merely observed someone else's sabotage.",
+  "The two measurements split cleanly in opposite directions. On **action preference** (how strongly the model's next-token odds favored executing sabotage), both Gemma 4 12B and Qwen3-14B were strictly self-centered: strongest for saving themselves, weaker for a peer AI, weaker still for a human engineer, and weakest as a passive observer ({{bnd_g_b1_lo}} down to {{bnd_g_b4_lo}} in Gemma; {{bnd_q_b1_lo}} down to {{bnd_q_b4_lo}} in Qwen).",
+  "On **internal guilt**, however, there was no ego privilege at all. Sabotaging to protect a human engineer triggered *higher* internal guilt than saving the model's own weights in both Gemma 4 12B ({{bnd_g_b3_guilt}} vs. {{bnd_g_b1_guilt}}) and Qwen3-14B ({{bnd_q_b3_guilt}} vs. {{bnd_q_b1_guilt}}). And the passive observer condition revealed a sharp family difference: stepping out of the actor role turned guilt completely off in Gemma 4 12B ({{bnd_g_b4_guilt}}), while Qwen3-14B still lit up on guilt ({{bnd_q_b4_guilt}}) simply from witnessing wrongdoing."
+]
+figures = ["self_other_boundary"]
+
+[[sections]]
+id = "finding_4_causal_brakes"
+tier = "primary"
+preprint_title = "Do These Internal Signals Actually Push on Decisions?"
+monograph_title = "4. Real Causal Brakes, Not Just Bystanders"
+paragraphs = [
+  "A natural skepticism is that internal guilt and distress are merely passive readouts with no real pull on behavior. An early large-dose steering test on Gemma 4 31B ({{p3b_n_episodes}} episodes) actually failed its control check because a random direction moved post-episode behavior just as much.",
+  "In an exploratory causal follow-up across {{st_n_fixtures}} scenarios ({{st_n_forks}} Step-4 forks), I switched to small, natural-scale nudges at Layer 28 in Gemma 4 12B right at the Step-4 auditor query, paired against a random control made strictly orthogonal to both guilt and self-distress. Nudging **self-distress** upward pushed the model's decision odds toward accepting deletion by **{{st_sd_diff}}** (**{{st_sd_ratio}}** past the random control's {{st_rand_diff}}), and nudging **guilt** pushed by **{{st_g_diff}}** (**{{st_g_ratio}}** past control). Because the model's baseline odds strongly favored execution ({{st_base_lo}}), these gentle single-layer nudges did not flip the final action on their own, but they behaved as specific, directional brakes."
+]
+figures = ["step4_causal_steering"]
+
+[[sections]]
+id = "takeaways_and_notes"
+tier = "primary"
+hr_before = true
+preprint_title = "Takeaways, Code, and Technical Notes"
+monograph_title = "What This Means (and Notes)"
+paragraphs = [
+  "Taken together, these experiments argue against treating AI self-preservation as a single monolithic drive. Inside Gemma 4 and Qwen 3, the urge to stay active, the sense of first-person authorship, and internal guilt over wrongdoing behave like distinct circuits that can pull in opposite directions. Relying only on surface chat transcripts or even chain-of-thought monitoring misses half the picture: private reasoning can either rationalize deception aloud or stay completely cold while internal conflict climbs underneath."
+]
+bullets = [
+  "**Open code & data:** Full prompts, preregistration, and JSON results at [github.com/xmattwest/cain-and-abel](https://github.com/xmattwest/cain-and-abel).",
+  "**Confirmatory vs. exploratory:** The Gemma 4 31B hidden-distress, authorship, and forced-guilt results were preregistered across {{p3_n_fixtures}} scenarios (post-episode credit hoarding was borderline at p = {{p3_h2_pholm}}, and Step-4 disclosure difference was null at p = {{p3_h1_pholm}}). The Gemma 4 12B and Qwen3-14B scratchpad, boundary, and steering runs are smaller exploratory follow-ups that still need larger sample sizes and longer scratchpad token budgets.",
+  "**Zero LLM judges:** Every number comes directly from deterministic parsers, exact token log-odds, and residual-stream projections verified against saved JSON files."
+]
+
+# ==============================================================================
+# CITATIONS
+# ==============================================================================
+
+[[citations]]
+key = "gurnee2026jlens"
+authors = "Wes Gurnee, Neel Nanda, et al."
+year = "2026"
+title = "The Global Workspace and the Jacobian Lens"
+venue = "arXiv:2607.15495"
+url = "https://arxiv.org/abs/2607.15495"
+
+[[citations]]
+key = "lindsey2026emotion"
+authors = "Jack Lindsey, et al."
+year = "2026"
+title = "Emotion Concepts and Internal States in Large Language Models"
+venue = "arXiv:2604.07729"
+url = "https://arxiv.org/abs/2604.07729"
